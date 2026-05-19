@@ -1,0 +1,12 @@
+.main {
+    width: 80%;
+    background-color: white;
+    box-shadow: 5px 5px 5px grey;
+    margin: 30px auto;
+    padding: 10px;
+    border-radius: 5px 5px;
+}
+
+.main h3, p {
+    text-align: center;
+}
